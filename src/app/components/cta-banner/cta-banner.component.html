@@ -1,0 +1,95 @@
+<section id="candidatos" class="relative py-32 bg-chasqui-black overflow-hidden">
+
+  <!-- Full-bleed background -->
+  <div class="absolute inset-0 pointer-events-none">
+    <!-- Red diagonal gradient -->
+    <div class="absolute inset-0 bg-gradient-to-br from-chasqui-red/20 via-transparent to-transparent"></div>
+    <!-- Horizontal texture lines -->
+    <div class="absolute inset-0"
+         style="background-image: repeating-linear-gradient(
+           90deg,
+           transparent,
+           transparent 79px,
+           rgba(212,0,0,0.04) 79px,
+           rgba(212,0,0,0.04) 80px
+         );">
+    </div>
+    <!-- Big ghost letters -->
+    <div class="absolute inset-0 flex items-center justify-center overflow-hidden select-none">
+      <span class="font-display text-[25vw] text-white opacity-[0.02] leading-none tracking-tighter whitespace-nowrap">
+        VOTA
+      </span>
+    </div>
+  </div>
+
+  <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+
+    <!-- Label -->
+    <div class="flex items-center justify-center gap-3 mb-6">
+      <div class="w-8 h-0.5 bg-chasqui-red"></div>
+      <span class="section-label">Tu voto tiene poder</span>
+      <div class="w-8 h-0.5 bg-chasqui-red"></div>
+    </div>
+
+    <!-- Title -->
+    <h2 class="section-title text-white mb-6">
+      Comparte a tus<br/>
+      <span class="text-chasqui-red">Candidatos</span>
+    </h2>
+
+    <p class="font-body text-white/60 text-lg leading-relaxed max-w-xl mx-auto mb-12">
+      Ayuda a que más peruanos se informen antes de votar. Comparte El Chasqui con tu familia, amigos y comunidad.
+    </p>
+
+    <!-- Main CTA Button -->
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+
+      <button
+        (click)="onShare()"
+        class="group relative overflow-hidden bg-chasqui-red border-2 border-chasqui-red
+               font-accent font-semibold uppercase tracking-widest text-white text-lg
+               px-12 py-5 cursor-pointer
+               transition-all duration-300
+               hover:bg-chasqui-red-dark
+               animate-pulse-red"
+      >
+        <!-- Shimmer effect -->
+        <span class="absolute inset-0 -skew-x-12 bg-white/10 -translate-x-full group-hover:translate-x-full
+                     transition-transform duration-700"></span>
+        <span class="relative flex items-center gap-3">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/>
+          </svg>
+          Compartir a tus candidatos
+        </span>
+      </button>
+
+      <a href="#propuestas"
+         class="btn-outline text-base px-10 py-4.5 flex items-center gap-2">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+        </svg>
+        Ver propuestas
+      </a>
+    </div>
+
+    <!-- Social proof stats -->
+    <div class="grid grid-cols-3 max-w-lg mx-auto gap-8 border-t border-white/10 pt-12">
+      <div>
+        <p class="font-display text-4xl text-chasqui-red">48K</p>
+        <p class="font-body text-xs text-white/40 uppercase tracking-widest mt-1">Compartidos</p>
+      </div>
+      <div class="border-x border-white/10">
+        <p class="font-display text-4xl text-white">210K</p>
+        <p class="font-body text-xs text-white/40 uppercase tracking-widest mt-1">Visitantes</p>
+      </div>
+      <div>
+        <p class="font-display text-4xl text-chasqui-red">32</p>
+        <p class="font-body text-xs text-white/40 uppercase tracking-widest mt-1">Regiones</p>
+      </div>
+    </div>
+
+  </div>
+</section>

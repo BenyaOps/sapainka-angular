@@ -1,0 +1,129 @@
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-chasqui-black">
+
+  <!-- Background: diagonal red stripe -->
+  <div class="absolute inset-0 pointer-events-none">
+    <div class="absolute top-0 right-0 w-1/2 h-full bg-chasqui-red opacity-5
+                [clip-path:polygon(20%_0%,100%_0%,100%_100%,0%_100%)]"></div>
+
+    <!-- Horizontal lines texture -->
+    <div class="absolute inset-0"
+         style="background-image: repeating-linear-gradient(
+           0deg,
+           transparent,
+           transparent 39px,
+           rgba(255,255,255,0.02) 39px,
+           rgba(255,255,255,0.02) 40px
+         );">
+    </div>
+
+    <!-- Big ghost text background -->
+    <div class="absolute bottom-0 left-0 right-0 flex justify-center overflow-hidden select-none pointer-events-none">
+      <span class="font-display text-[22vw] text-white opacity-[0.025] leading-none tracking-tight whitespace-nowrap">
+        PERÚ 2026
+      </span>
+    </div>
+  </div>
+
+  <!-- Content -->
+  <div class="relative z-10 max-w-7xl mx-auto px-6 pt-32 pb-20 grid lg:grid-cols-2 gap-16 items-center">
+
+    <!-- Left: Main Title -->
+    <div>
+      <!-- Label -->
+      <div class="flex items-center gap-3 mb-6 animate-fade-up opacity-0 delay-100">
+        <div class="w-8 h-0.5 bg-chasqui-red"></div>
+        <span class="section-label">República del Perú</span>
+      </div>
+
+      <!-- Title -->
+      <h1 class="font-display leading-none mb-4 animate-fade-up opacity-0 delay-200">
+        <span class="block text-[11vw] md:text-[7rem] lg:text-[8rem] text-white tracking-tight">
+          ELECCIONES
+        </span>
+        <span class="block text-[11vw] md:text-[7rem] lg:text-[8rem] text-chasqui-red tracking-tight -mt-2">
+          2026
+        </span>
+      </h1>
+
+      <p class="font-body text-white/60 text-lg leading-relaxed max-w-md mb-10
+                animate-fade-up opacity-0 delay-300">
+        Infórmate, compara propuestas y decide con consciencia.
+        El Chasqui es tu guía electoral para las elecciones generales del Perú.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="flex flex-wrap gap-4 animate-fade-up opacity-0 delay-400">
+        <a href="#propuestas" class="btn-primary">
+          Ver Propuestas
+        </a>
+        <a href="#encuestas" class="btn-outline">
+          Ver Encuestas
+        </a>
+      </div>
+    </div>
+
+    <!-- Right: Countdown + Stats -->
+    <div class="flex flex-col gap-6 animate-fade-up opacity-0 delay-300">
+
+      <!-- Countdown -->
+      <div class="border border-white/10 bg-white/5 p-8">
+        <p class="section-label mb-6">Faltan para las elecciones</p>
+        <div class="grid grid-cols-3 gap-4">
+
+          <div class="flex flex-col items-center">
+            <span class="font-display text-6xl md:text-7xl text-white leading-none">
+              {{ daysLeft() }}
+            </span>
+            <span class="font-accent text-xs text-white/40 uppercase tracking-widest mt-2">Días</span>
+          </div>
+
+          <div class="flex flex-col items-center border-x border-white/10">
+            <span class="font-display text-6xl md:text-7xl text-chasqui-red leading-none">
+              {{ hoursLeft() }}
+            </span>
+            <span class="font-accent text-xs text-white/40 uppercase tracking-widest mt-2">Horas</span>
+          </div>
+
+          <div class="flex flex-col items-center">
+            <span class="font-display text-6xl md:text-7xl text-white leading-none">
+              {{ minutesLeft() }}
+            </span>
+            <span class="font-accent text-xs text-white/40 uppercase tracking-widest mt-2">Minutos</span>
+          </div>
+
+        </div>
+        <div class="mt-6 pt-6 border-t border-white/10">
+          <p class="font-body text-white/40 text-sm text-center">
+            📅 5 de Abril, 2026 — Elección General
+          </p>
+        </div>
+      </div>
+
+      <!-- Stats bar -->
+      <div class="grid grid-cols-3 border border-white/10 divide-x divide-white/10">
+        <div class="p-5 text-center">
+          <p class="font-display text-3xl text-chasqui-red">18+</p>
+          <p class="font-body text-xs text-white/40 mt-1">candidatos</p>
+        </div>
+        <div class="p-5 text-center">
+          <p class="font-display text-3xl text-white">4</p>
+          <p class="font-body text-xs text-white/40 mt-1">categorías</p>
+        </div>
+        <div class="p-5 text-center">
+          <p class="font-display text-3xl text-chasqui-red">24M</p>
+          <p class="font-body text-xs text-white/40 mt-1">electores</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
+    <span class="font-accent text-[10px] text-white/30 uppercase tracking-widest">Scroll</span>
+    <svg class="w-4 h-4 text-white/30" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+    </svg>
+  </div>
+
+</section>

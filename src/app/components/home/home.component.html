@@ -1,0 +1,39 @@
+<div class="min-h-screen bg-chasqui-black">
+  <!-- Fixed Navbar -->
+  <app-navbar />
+
+  <!-- Main content -->
+  <main>
+    <!-- Hero: Elecciones 2026 -->
+    <app-hero />
+
+    <!-- Propuestas de categoría -->
+    <app-proposal-categories />
+
+    <!-- Agregado de encuestas -->
+    <app-poll-aggregator />
+
+    <!-- Compartir candidatos CTA -->
+    <app-cta-banner />
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-chasqui-black border-t border-white/10 py-10">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-7 h-7 bg-chasqui-red flex items-center justify-center">
+          <span class="font-display text-xs text-white">EC</span>
+        </div>
+        <span class="font-display text-lg text-white uppercase tracking-widest">El Chasqui</span>
+      </div>
+      <p class="font-body text-xs text-white/30 text-center">
+        © 2026 El Chasqui — Información electoral independiente para el Perú.<br class="md:hidden"/>
+        Los datos de encuestas son referenciales y no constituyen una predicción oficial.
+      </p>
+      <div class="flex items-center gap-1">
+        <div class="w-2 h-2 rounded-full bg-chasqui-red animate-pulse"></div>
+        <span class="font-accent text-xs text-white/30 uppercase tracking-widest">Datos en vivo</span>
+      </div>
+    </div>
+  </footer>
+</div>
