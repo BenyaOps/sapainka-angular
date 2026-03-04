@@ -3,7 +3,7 @@
   [class.bg-chasqui-black]="isScrolled()"
   [class.bg-transparent]="!isScrolled()"
   [class.border-b]="isScrolled()"
-  [class.border-white\/10]="isScrolled()"
+  [class.border-white\10]="isScrolled()"
   [class.backdrop-blur-sm]="isScrolled()"
 >
   <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
@@ -61,6 +61,7 @@
             class="w-full bg-white/10 border border-white/20 text-white placeholder-white/40
                    font-body text-sm px-4 py-2 focus:outline-none focus:border-chasqui-red
                    transition-colors duration-200"
+            name="search"
           />
         </form>
       </div>
@@ -83,7 +84,7 @@
         <svg *ngIf="isSearchOpen()" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
         </svg>
-        <span class="hidden sm:inline">{{ isSearchOpen() ? 'Cerrar' : 'Buscar' }}</span>
+        <span class="hidden sm:inline">{{ isSearchOpen() ? "Cerrar" : "Buscar" }}</span>
       </button>
     </div>
 

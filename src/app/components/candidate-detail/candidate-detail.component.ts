@@ -62,6 +62,7 @@ export class CandidateDetailComponent implements OnInit {
     });
   }
 
+  // Métodos para manejar la lógica de la pestaña y animaciones
   setTab(tab: 'propuestas' | 'trayectoria' | 'encuestas'): void {
     this.activeTab.set(tab);
   }

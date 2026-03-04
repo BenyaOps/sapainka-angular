@@ -49,7 +49,7 @@
 
   .card-category {
     @apply relative overflow-hidden bg-chasqui-gray-dark border border-white/10
-           p-8 cursor-pointer group
+           p-8 cursor-pointer
            transition-all duration-300
            hover:border-chasqui-red hover:bg-chasqui-gray-mid;
   }

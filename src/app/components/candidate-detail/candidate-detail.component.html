@@ -150,7 +150,7 @@
     <div class="max-w-7xl mx-auto px-6">
       <div class="flex gap-0">
         <button *ngFor="let tab of tabs"
-          (click)="setTab(tab.key as any)"
+          (click)="setTab(tab.key)"
           class="relative font-accent text-sm uppercase tracking-widest px-8 py-5 transition-colors duration-200"
           [class.text-white]="activeTab() === tab.key"
          
@@ -186,17 +186,16 @@
 
           <!-- Priority indicator -->
           <div class="flex items-center justify-between mb-6">
-            <span class="font-accent text-xs uppercase tracking-[0.2em] px-3 py-1 border"
-                  [class.border-chasqui-red]="proposal.priority === 'alta'"
-                  [class.text-chasqui-red]="proposal.priority === 'alta'"
-                  [class.bg-chasqui-red/10]="proposal.priority === 'alta'"
-                  [class.border-yellow-500]="proposal.priority === 'media'"
-                  [class.text-yellow-500]="proposal.priority === 'media'"
-                  [class.bg-yellow-500/10]="proposal.priority === 'media'"
-                  [class.border-white/20]="proposal.priority === 'baja'"
-                  [class.text-white/40]="proposal.priority === 'baja'">
-              {{ priorityLabel[proposal.priority] }}
-            </span>
+            <span
+            class="font-accent text-xs uppercase tracking-[0.2em] px-3 py-1 border"
+            [ngClass]="{
+              'border-chasqui-red text-chasqui-red bg-chasqui-red/10': proposal.priority === 'alta',
+              'border-yellow-500 text-yellow-500 bg-yellow-500/10': proposal.priority === 'media',
+              'border-white/20 text-white/40': proposal.priority === 'baja'
+            }"
+          >
+            {{ priorityLabel[proposal.priority] }}
+          </span>
             <span class="font-body text-xs text-white/30">{{ proposal.category }}</span>
           </div>
 

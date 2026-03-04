@@ -13,11 +13,13 @@ export class NavbarComponent {
   isSearchOpen = signal(false);
   searchQuery = signal('');
 
-  @HostListener('window:scroll')
+  // Listen to window scroll events to update the isScrolled signal
+  @HostListener('window:scroll') 
   onScroll(): void {
     this.isScrolled.set(window.scrollY > 40);
   }
 
+  // Toggle the search input visibility
   toggleSearch(): void {
     this.isSearchOpen.update(v => !v);
     if (!this.isSearchOpen()) {
@@ -25,6 +27,7 @@ export class NavbarComponent {
     }
   }
 
+  // Handle the search form submission
   onSearch(event: Event): void {
     event.preventDefault();
     const query = this.searchQuery();
